@@ -1,3 +1,5 @@
+
+
 # FavMenu2 patched version #
 
 FavMenu2 stores a list of your favorite folders, and let you quickly
@@ -9,7 +11,7 @@ Commander.
 
 Original Author: Miodrag Milic
 
-Download the orignal version: <http://www.totalcmd.net/plugring/TC_FavMenu2.html>
+Download the original version: <http://www.totalcmd.net/plugring/TC_FavMenu2.html>
 
 ## About this fork ##
 
@@ -69,6 +71,3 @@ that folder in the default file manager (which is configurable in
 
 FavMenu supports Total Commander's pseudo variables, such as `$DESKTOP`,
 `$PERSONAL`, refer `Includes/pseudo.ahk` for detailed info.
-
-
- 
